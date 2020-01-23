@@ -1,1 +1,1 @@
-Это список разделов девманов.
+* [Расширения](https://github.com/Teplitsa/Leyka/wiki/).
