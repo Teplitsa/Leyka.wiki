@@ -1,1 +1,1 @@
-* [Расширения](https://github.com/Teplitsa/Leyka/wiki/).
+* [Расширения](https://github.com/Teplitsa/Leyka/wiki/)
